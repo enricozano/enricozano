@@ -4,8 +4,7 @@ I have an **MSc in Quantum Information Science** from the **University of Copenh
 
 I work where **optimization meets quantum computing**. In my Master's thesis I used quasi-Newton (L-BFGS) steps on the Gibbs dual to cut the number of oracle calls Hamiltonian Updates needs to solve semidefinite programs. I also like functional programming, and I build small tools that automate boring data work.
 
-- 🔬 **Research:** quantum SDP solvers, Hamiltonian Updates, convex optimization
-- 🧮 **Also into:** quantum circuit optimization, programming languages, Haskell
+- 🔬 **Research:** quantum optimization algorithms
 
 ## 🛠️ Tech
 
